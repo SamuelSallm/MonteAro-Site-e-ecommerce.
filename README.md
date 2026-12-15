@@ -1,45 +1,91 @@
-# MonteAro-Site-e-ecommerce.
-Site institucional de Pneus, aros e acessórios da Monte-Aro. Feito por um grupo de amigos durante o primeiro semestre da faculdade - Ciência da Computação. Utilizando HTML, CSS e JavaScript.
+# MonteAro — Site e E-commerce
 
+Site institucional da Monte-Aro para venda de pneus, aros e acessórios automotivos.
 
+O projeto foi desenvolvido por um grupo de amigos durante o primeiro semestre do curso de Ciência da Computação, como uma aplicação prática dos fundamentos de desenvolvimento web.
+
+## Tecnologias
+
+- HTML5
+- CSS3
+- JavaScript
+- Firebase Authentication
+
+## Funcionalidades
+
+- Página inicial com banner, benefícios, destaques e catálogo
+- Catálogos de pneus, aros, acessórios e marcas
+- Páginas individuais de produtos
+- Carrinho de compras com cálculo do valor total
+- Login e perfil de usuário
+- Proteção da página de perfil
+- Dados do perfil armazenados no navegador
+- Central de suporte com dúvidas frequentes
+
+## Estrutura do projeto
+
+```text
 MonteAro/
 ├── Inicio/
-│   └── inicio.html            Página inicial (banner, benefícios, destaques, catálogo, marcas)
+│   └── inicio.html             Página inicial
 ├── Pneus/
-│   ├── pagPneus.html          Catálogo completo de pneus
-│   └── 13 páginas de produto (michelin-primacy-4.html, pirelli-cinturato-p7.html, ...)
+│   ├── pagPneus.html           Catálogo de pneus
+│   └── *.html                  Páginas dos produtos
 ├── Aros/
-│   ├── aros.html              Catálogo de aros
-│   └── 4 páginas de produto (aro-14-chevrolet.html, aro-15-volkswagen.html, ...)
+│   ├── aros.html               Catálogo de aros
+│   └── *.html                  Páginas dos produtos
 ├── Acessórios/
-│   ├── Acessórios.html        Página de acessórios
+│   ├── Acessórios.html         Catálogo de acessórios
 │   └── style.css
 ├── Marcas/
-│   ├── Marcas.html            Catálogo de marcas (Pirelli, Michelin, Goodyear, Bridgestone)
+│   ├── Marcas.html             Catálogo de marcas
 │   └── Marcas.css
 ├── Carrinho/
-│   ├── carrinho.html          Página do carrinho (3 ofertas + lista + total)
-│   ├── styles.css             Estilos próprios do carrinho
-│   ├── cabecalho.css          Cabeçalho do site isolado para esta página
-│   ├── script.js              Lógica do carrinho desta página
-│   ├── carrinho.js            Script compartilhado por todas as páginas (contador + adicionar)
-│   └── fundoMonteAro4k.jpg.jpeg
+│   ├── carrinho.html           Página do carrinho
+│   ├── styles.css              Estilos do carrinho
+│   ├── cabecalho.css           Cabeçalho da página
+│   ├── script.js               Lógica do carrinho
+│   └── carrinho.js             Contador e adição de produtos
 ├── Login/
-│   ├── login.html             Tela de login
+│   ├── login.html
 │   ├── style.css
-│   ├── login.js               Entrada, saída e mensagens de erro
-│   ├── firebase-config.js     Inicialização do Firebase
-│   └── proteger-perfil.js     Protege a página de perfil
+│   ├── login.js                Autenticação e mensagens
+│   └── firebase-config.js      Configuração do Firebase
 ├── Perfil/
-│   ├── perfil.html            Perfil do usuário (protegido por login)
-│   ├── script.js              Foto, "Meus Dados" e dados salvos no navegador
-│   ├── css/style.css
-│   └── img/
+│   ├── perfil.html             Perfil protegido por login
+│   ├── script.js
+│   └── css/style.css
 ├── Suporte/
-│   ├── suporte.html           Central de relacionamento / dúvidas frequentes
+│   ├── suporte.html
 │   └── suporte.css
 ├── css/
-│   ├── style.css              Base do site: paleta, cabeçalho, rodapé, cards
-│   ├── catalogo.css           Grade dos catálogos
-│   └── produto.css            Página de produto (foto, ficha técnica)
-└── imagens/                   Logos, banners e fotos dos produtos
+│   ├── style.css               Estilos principais
+│   ├── catalogo.css            Grade dos catálogos
+│   └── produto.css             Página de produto
+└── imagens/                    Logos, banners e fotos dos produtos
+```
+
+## Como executar
+
+Este projeto não possui dependências ou processo de compilação.
+
+1. Faça o download ou clone deste repositório.
+2. Abra a pasta do projeto.
+3. Execute o arquivo `MonteAro/Inicio/inicio.html` em um navegador.
+
+Para uma experiência melhor durante o desenvolvimento, utilize uma extensão de servidor local, como Live Server no VS Code.
+
+## Firebase
+
+A tela de login utiliza o Firebase Authentication. Para configurar o projeto:
+
+1. Crie um projeto no [Firebase Console](https://console.firebase.google.com/).
+2. Registre o aplicativo web no projeto.
+3. Informe as credenciais em `Login/firebase-config.js`.
+4. Ative o método de login usado pela aplicação no Firebase Authentication.
+
+Não envie ao repositório credenciais privadas, configurações administrativas ou arquivos sensíveis.
+
+## Status do projeto
+
+Projeto acadêmico concluído, mantido para estudo e demonstração de conceitos de HTML, CSS, JavaScript e autenticação.
