@@ -9,6 +9,7 @@ O projeto foi desenvolvido por um grupo de amigos durante o primeiro semestre do
 - HTML5
 - CSS3
 - JavaScript
+- LocalStorage para persistência de dados como substituição a um banco de dados
 - Firebase Authentication
 
 ## Funcionalidades
@@ -19,7 +20,7 @@ O projeto foi desenvolvido por um grupo de amigos durante o primeiro semestre do
 - Carrinho de compras com cálculo do valor total
 - Login e perfil de usuário
 - Proteção da página de perfil
-- Dados do perfil armazenados no navegador
+- Dados do perfil armazenados no navegador por meio do LocalStorage
 - Central de suporte com dúvidas frequentes
 
 ## Estrutura do projeto
@@ -74,6 +75,10 @@ Este projeto não possui dependências ou processo de compilação.
 3. Execute o arquivo `MonteAro/Inicio/inicio.html` em um navegador.
 
 Para uma experiência melhor durante o desenvolvimento, utilize uma extensão de servidor local, como Live Server no VS Code.
+
+## Persistência dos dados
+
+Como substituição a um banco de dados, o projeto utiliza o LocalStorage do navegador para armazenar informações persistentes localmente, como os dados do perfil. Os dados permanecem no navegador do usuário e não são compartilhados automaticamente entre dispositivos.
 
 ## Firebase
 
